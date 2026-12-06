@@ -2,7 +2,11 @@
 # 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
-
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u
+https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8
+https://iptv-org.github.io/iptv/countries/cn.m3u
+https://iptv.homecenter.fun:16666/playlist.m3u
 
 
 
